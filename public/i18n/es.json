@@ -1,0 +1,14 @@
+{
+  "brand": {
+    "name": "Triage",
+    "logoAlt": "Triage"
+  },
+  "common": {
+    "save": "Guardar cambios",
+    "cancel": "Cancelar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "confirm": "Confirmar",
+    "loading": "Cargando..."
+  }
+}

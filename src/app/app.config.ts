@@ -1,21 +1,24 @@
-import { ApplicationConfig, provideBrowserGlobalErrorListeners } from '@angular/core';
+import { provideHttpClient } from '@angular/common/http';
+import { ApplicationConfig, isDevMode, provideBrowserGlobalErrorListeners } from '@angular/core';
 import { provideRouter } from '@angular/router';
-import { provideHlmSidebarConfig } from '@spartan-ng/helm/sidebar';
+import { provideTransloco } from '@jsverse/transloco';
 
-import { routes } from './shared/routes/app.routes';
+import { routes } from './app.routes';
+import { TranslocoHttpLoader } from './core/i18n/transloco-loader';
 
 export const appConfig: ApplicationConfig = {
   providers: [
     provideBrowserGlobalErrorListeners(),
+    provideHttpClient(),
     provideRouter(routes),
-    provideHlmSidebarConfig({
-        sidebarWidth: '14rem',
-        sidebarWidthMobile: '18rem',
-        sidebarWidthIcon: '3rem',
-        sidebarCookieName: 'sidebar_state',
-        sidebarCookieMaxAge: 60 * 60 * 24 * 7,
-        sidebarKeyboardShortcut: 'b',
-        mobileBreakpoint: '768px',
+    provideTransloco({
+      config: {
+        availableLangs: ['es'],
+        defaultLang: 'es',
+        reRenderOnLangChange: true,
+        prodMode: !isDevMode(),
+      },
+      loader: TranslocoHttpLoader,
     }),
-    ],
+  ],
 };

@@ -1,0 +1,9 @@
+{
+  "activeSession": "Sesión activa",
+  "welcome": "Bienvenido, {{ name }}",
+  "description": "Has ingresado correctamente al sistema Triage.",
+  "logout": "Cerrar sesión",
+  "toasts": {
+    "loggedOut": "Sesión cerrada"
+  }
+}

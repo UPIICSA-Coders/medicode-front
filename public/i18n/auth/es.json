@@ -1,0 +1,59 @@
+{
+  "login": {
+    "title": "Iniciar sesión",
+    "subtitle": "Accede al portal clínico con tu folio de personal.",
+    "usernameLabel": "Folio de personal",
+    "usernamePlaceholder": "Ej. TRG-MED-0042",
+    "passwordLabel": "Contraseña",
+    "passwordPlaceholder": "••••••••••••",
+    "showPasswordAria": "Mostrar contraseña",
+    "hidePasswordAria": "Ocultar contraseña",
+    "rememberLabel": "Recordar sesión",
+    "rememberDescription": "Si no se marca, la sesión dura 1 día o hasta cerrar sesión.",
+    "submit": "Iniciar sesión",
+    "forgotPassword": "¿Olvidaste tu contraseña?",
+    "loading": {
+      "title": "Iniciando sesión",
+      "spinnerAria": "Verificando tu cuenta",
+      "subtitle": "Verificando tu cuenta..."
+    },
+    "error": {
+      "title": "No se pudo iniciar sesión",
+      "description": "El folio de personal o la contraseña no son correctos. Verifica tus datos e intenta de nuevo."
+    },
+    "validation": {
+      "usernameRequired": "Ingresa tu folio de personal.",
+      "passwordRequired": "Ingresa tu contraseña."
+    },
+    "toasts": {
+      "successTitle": "Inicio de sesión exitoso",
+      "successDescription": "Bienvenido, {{ name }}."
+    }
+  },
+  "recover": {
+    "title": "Recuperar acceso",
+    "subtitle": "Ingresa tu correo de contacto para recibir un enlace temporal.",
+    "emailLabel": "Correo electrónico de contacto",
+    "emailPlaceholder": "Ej. carlos.mendoza@triage.mx",
+    "submit": "Enviar enlace de recuperación",
+    "submitting": "Enviando...",
+    "spinnerAria": "Enviando enlace de recuperación",
+    "backToLogin": "Volver a iniciar sesión",
+    "expired": {
+      "title": "Enlace expirado",
+      "description": "Este enlace venció. Solicita uno nuevo para restablecer tu contraseña."
+    },
+    "submitted": {
+      "title": "Revisa tu correo",
+      "description": "Si el correo está registrado en el sistema, recibirás un enlace temporal para restablecer tu contraseña."
+    },
+    "validation": {
+      "emailRequired": "Ingresa tu correo electrónico de contacto.",
+      "emailInvalid": "Ingresa un correo electrónico válido."
+    },
+    "toasts": {
+      "sentTitle": "Solicitud enviada",
+      "sentDescription": "Si el correo existe en el sistema, recibirás instrucciones pronto."
+    }
+  }
+}
